@@ -1,7 +1,7 @@
-Table Customer
+**Table Customer**
 
-| Fields   |     Type      |
-|----------|:-------------:|
-| ID (PK)  |  int (auto)   |
-| col 2 is |    centered   |
-| col 3 is | right-aligned |
+| Fields    |     Type      | Nullable |
+|---------- |:------------- |:--------:|
+| ID (PK)   |  int (auto)   |[]        |
+| FirstName |               |[x]       |
+| LastName  | right-aligned |[x]       |
