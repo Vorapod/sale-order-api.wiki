@@ -1,9 +1,29 @@
 **Table Customer**
 
 
-| Fields    |     Type      | Nullable |
-|---------- |:------------- |:--------:|
-| ID (PK)   |  int (auto)   |<ul><li>- [ ] </li></ul>|
-| FirstName |  nvarchar(255) |<ul><li>- [ ] </li></ul>|
-| LastName  |  nvarchar(255) |<ul><li>- [ ] </li></ul>|
-| Status    |  int |<ul><li>- [ ] </li></ul>|
+| Fields    |     Type      | Description | Example
+|---------- |:------------- |:-----------:|:-----------:| 
+| id (PK)   |  int (auto)   | รหัสลูกค้า | 1
+| first_name |  nvarchar(255) | ชื่อลูกค้า | วรพรต
+| last_name  |  nvarchar(255) | นามสกุลลูกค้า| เอิบโชคชัย
+| status    |  smallint | สถานะลูกค้า | 1 (active), 0 (inactive)
+
+**Table Product**
+
+
+| Fields    |     Type      | Description | Example
+|---------- |:------------- |:-----------:|:-----------:| 
+| id (PK)   |  int (auto)   | รหัสสินค้า | 1
+| name |  nvarchar(255) | ชื่อสินค้า | ชมนม
+| price  |  double | ราคาสินค้า | 50.00
+| status    |  smallint | สถานะสินค้า | 1 (active), 0 (inactive)
+
+**Table Order**
+
+
+| Fields    |     Type      | Description | Example
+|---------- |:------------- |:-----------:|:-----------:| 
+| id (PK)   |  int (auto)   | รหัสรายการขาย | 1
+| customer_id (FK) |  int | รหัสลูกค้า | 1
+| product_id (FK) |  int | รหัสสินค้า | 1
+| grand_total    |  double | จำนวน | 50.00
