@@ -32,7 +32,7 @@
 
 | Fields    |     Type      | Description | Example
 |---------- |:------------- |:-----------:|:-----------:| 
-| id (PK)   |  int (auto)   | รหัสรายละเอียดการขาย | 1
+| id (PK)   |  int (auto)   | รหัสรายการสินค้าของการขาย | 1
 | order_id (PK)   |  int (auto)   | รหัสรายการขาย | 1
 | product_id (FK) |  int | รหัสสินค้า | 1
 | quantity |  int | จำนวนที่ขาย| 2
