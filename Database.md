@@ -1,4 +1,4 @@
-**Table Customer**
+**Table: customer**
 
 
 | Fields    |     Type      | Description | Example
@@ -8,7 +8,7 @@
 | last_name  |  nvarchar(255) | นามสกุลลูกค้า| เอิบโชคชัย
 | status    |  smallint | สถานะลูกค้า | 1 (active), 0 (inactive)
 
-**Table Product**
+**Table: product**
 
 
 | Fields    |     Type      | Description | Example
@@ -18,12 +18,22 @@
 | price  |  double | ราคาสินค้า | 50.00
 | status    |  smallint | สถานะสินค้า | 1 (active), 0 (inactive)
 
-**Table Order**
+**Table: order**
 
 
 | Fields    |     Type      | Description | Example
 |---------- |:------------- |:-----------:|:-----------:| 
 | id (PK)   |  int (auto)   | รหัสรายการขาย | 1
 | customer_id (FK) |  int | รหัสลูกค้า | 1
+| grand_total    |  double | จำนวน | 100.00
+
+**Table: order_detail**
+
+
+| Fields    |     Type      | Description | Example
+|---------- |:------------- |:-----------:|:-----------:| 
+| id (PK)   |  int (auto)   | รหัสรายละเอียดการขาย | 1
+| order_id (PK)   |  int (auto)   | รหัสรายการขาย | 1
 | product_id (FK) |  int | รหัสสินค้า | 1
-| grand_total    |  double | จำนวน | 50.00
+| quantity |  int | จำนวนที่ขาย| 2
+| total    |  double | จำนวน | 50.00
