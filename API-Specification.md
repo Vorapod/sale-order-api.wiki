@@ -1,5 +1,4 @@
-
-# **Customers** <br>
+# **Customer** 
 **คำอธิบาย**: สำหรับเพิ่มข้อมูลลูกค้า
 <br> URL: `/api/v1/customers`
 <br> METHOD: `POST`
@@ -15,10 +14,12 @@
 <br> Body
 ```json
 {
-   "Content-Type": "application/json"
+   "first_name": "วรพรต",
+   "last_name": "เอิบโชคชัย",
+   "status": 1
 }
 ```
-<br> **Request**
+<br> **Response**
 <br> Header
 ```json
 {
@@ -29,13 +30,18 @@
 <br> Body
 ```json
 {
-   "Content-Type": "application/json"
+   "id": 1,
+   "first_name": "วรพรต",
+   "last_name": "เอิบโชคชัย",
+   "status": 1
 }
 ```
 
 ***
 
-2. **Employee**
-3. **Products**
-4. **Order**
-5. **Order Detail**
+# **Product**
+***
+# **Order**
+***
+# **Order Detail**
+***
