@@ -28,16 +28,22 @@
 ```
 
 <br> Body
+Success
 ```json
 {
-    status : "success",
-    data : {
-        "order" : { "id": 1, "first_name": "วรพรต", "last_name": "เอิบโชคชัย", "status": 1 }
-     }
+  "status": "success",
+  "data": {
+    "order" : { "id": 1, "first_name": "วรพรต", "last_name": "เอิบโชคชัย", "status": 1 }
+  }
 }
-
 ```
-
+Fail
+```json
+{
+  "status": "fail",
+  "data": "Duplicate firstname and lastname."
+}
+```
 ***
 
 # **Product**
