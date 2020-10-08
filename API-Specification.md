@@ -28,7 +28,7 @@
 ```
 
 <br> Body
-Success
+<br> Success
 ```json
 {
   "status": "success",
@@ -37,7 +37,7 @@ Success
   }
 }
 ```
-Fail
+<br> Fail
 ```json
 {
   "status": "fail",
