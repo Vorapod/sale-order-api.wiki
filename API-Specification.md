@@ -40,8 +40,87 @@
 ***
 
 # **Product**
+**คำอธิบาย**: สำหรับเพิ่มข้อมูลสินค้า
+<br> URL: `/api/v1/products`
+<br> METHOD: `POST`
+<br> 
+<br> **Request**
+<br> Header
+```json
+{
+   "Content-Type": "application/json"
+}
+```
+
+<br> Body
+```json
+{
+   "name": "ชานม",
+   "price": 50.00,
+   "status": 1
+}
+```
+<br> **Response**
+<br> Header
+```json
+{
+   "Content-Type": "application/json"
+}
+```
+
+<br> Body
+```json
+{
+   "id": 1,
+   "name": "ชานม",
+   "price": 50.00,
+   "status": 1
+}
+```
+
 ***
 # **Order**
-***
-# **Order Detail**
+**คำอธิบาย**: สำหรับเพิ่มข้อมูลรายการขาย
+<br> URL: `/api/v1/orders`
+<br> METHOD: `POST`
+<br> 
+<br> **Request**
+<br> Header
+```json
+{
+   "Content-Type": "application/json"
+}
+```
+
+<br> Body
+```json
+{
+   "customer_id": 1,
+   "items": [
+      {
+        "product_id": 1,
+        "quantity": 1
+      },
+      {
+        "product_id": 2,
+        "quantity": 2
+      }
+   ]
+}
+```
+<br> **Response**
+<br> Header
+```json
+{
+   "Content-Type": "application/json"
+}
+```
+
+<br> Body
+```json
+{
+   "order_id": 1
+}
+```
+
 ***
