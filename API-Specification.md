@@ -41,7 +41,7 @@
 ```json
 {
   "status": "fail",
-  "data": "Duplicate firstname and lastname."
+  "data": "วรพรต เอิบโชคชัย มีอยู่ในระบบแล้ว."
 }
 ```
 ***
@@ -76,15 +76,23 @@
 ```
 
 <br> Body
+<br> Success
 ```json
 {
-   "id": 1,
-   "name": "ชานม",
-   "price": 50.00,
-   "status": 1
+  "status": "success",
+  "data": {
+    "product" : { "id": 1, "name": "ชานม", "price": "50.00", "status": 1 }
+  }
 }
 ```
 
+<br> Fail
+```json
+{
+  "status": "fail",
+  "data": "ชานม มีอยู่ในระบบแล้ว."
+}
+```
 ***
 # **Order**
 **คำอธิบาย**: สำหรับเพิ่มข้อมูลรายการขาย
@@ -124,10 +132,15 @@
 ```
 
 <br> Body
+<br> Success
 ```json
 {
-   "order_id": 1
+  "status": "success",
+  "data": {
+    "order" : { "id": 1, "name": "ชานม", "price": "50.00", "status": 1 }
+  }
 }
 ```
+
 
 ***
