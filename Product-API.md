@@ -1,3 +1,7 @@
+[POST: /api/v1/products](#post) - สำหรับเพิ่มข้อมูลสินค้า
+
+***
+<a name="post"></a>
 ## คำอธิบาย: สำหรับเพิ่มข้อมูลสินค้า
 ## URL: `/api/v1/products`
 ## METHOD: `POST`
