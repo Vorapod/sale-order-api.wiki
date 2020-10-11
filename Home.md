@@ -2,5 +2,5 @@
 2. [Database](https://github.com/Vorapod/sale-order-api/wiki/Database)
 3. API Specification
    * [Customer](https://github.com/Vorapod/sale-order-api/wiki/Customer-API)
-   * [Product](https://github.com/Vorapod/product-api/wiki/Product-API)
-   * [Order](https://github.com/Vorapod/order-api/wiki/Order-API)
+   * [Product](https://github.com/Vorapod/sale-order-api/wiki/Product-API)
+   * [Order](https://github.com/Vorapod/sale-order-api/wiki/Order-API)
