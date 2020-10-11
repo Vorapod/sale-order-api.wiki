@@ -1,4 +1,3 @@
-# **Customer API** 
 ## คำอธิบาย: สำหรับเพิ่มข้อมูลลูกค้า
 ## URL: `/api/v1/customers`
 ## METHOD: `POST`
