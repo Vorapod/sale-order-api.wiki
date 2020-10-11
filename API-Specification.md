@@ -33,7 +33,7 @@
 {
   "status": "success",
   "data": {
-    "order" : { "id": 1, "first_name": "วรพรต", "last_name": "เอิบโชคชัย", "status": 1 }
+    "customer" : { "id": 1, "first_name": "วรพรต", "last_name": "เอิบโชคชัย", "status": 1 }
   }
 }
 ```
@@ -137,8 +137,23 @@
 {
   "status": "success",
   "data": {
-    "order" : { "id": 1, "name": "ชานม", "price": "50.00", "status": 1 }
+    "order" : { 
+      "id": 1, 
+      "customer" : { "id": 1 },
+      "items":[
+        { "product_id": 1, "product_name": "ชานม", "price": "50.00",  "quantity": 1, "total": 50.00 },
+        { "product_id": 2, "product_name": "คาปูชิโน่", "price": "50.00", "quantity": 2, "total": 100.00 }
+      ],
+      "grand_otal": 150.00
+    }
   }
+}
+```
+<br> Fail
+```json
+{
+  "status": "fail",
+  "data": "กรุณาตรวจสอบข้อมูลลูกค้า เนื่องจากไม่พบข้อมูลลูกค้า ID ที่ 99"
 }
 ```
 
