@@ -1,8 +1,9 @@
-[POST: /api/v1/orders](#1)
-[GET: /api/v1/orders/1](#2)
+[POST: /api/v1/orders](#post_order) - สำหรับเพิ่มข้อมูลรายการขาย
+<br>[GET: /api/v1/orders/1](#get_order) - สำหรับดูข้อมูลรายการขายจากหมายเลขรายการขาย (Order ID)
 
-#1
-#คำอธิบาย:สำหรับเพิ่มข้อมูลรายการขาย
+***
+<a name="post_order"></a>
+## คำอธิบาย:สำหรับเพิ่มข้อมูลรายการขาย
 ## URL: `/api/v1/orders`
 ## METHOD: `POST`
 ### Request
@@ -63,11 +64,12 @@ Body _Fail_
 ```
 
 ***
-#2
-## คำอธิบาย: สำหรับดูข้อมูลรายการขายจากหมายเลขรายการขาย (Order ID)
+<a name="get_order"></a>
+## คำอธิบาย:สำหรับดูข้อมูลรายการขายจากหมายเลขรายการขาย (Order ID)
 ### URL: `/api/v1/orders/1`
 ### METHOD: `GET`
 ### Request
+
 Header
 ```json
 {
